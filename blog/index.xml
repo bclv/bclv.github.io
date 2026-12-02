@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Actualités on Badminton Club Le Vaud</title>
-    <link>https://bclv.ch/blog/</link>
-    <description>Recent content in Actualités on Badminton Club Le Vaud</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 17 Jun 2025 06:07:08 +0200</lastBuildDate>
-    <atom:link href="https://bclv.ch/blog/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Assemblée générale 2025</title>
-      <link>https://bclv.ch/blog/ag2025/</link>
-      <pubDate>Tue, 17 Jun 2025 06:07:08 +0200</pubDate>
-      <guid>https://bclv.ch/blog/ag2025/</guid>
-      <description>&lt;p&gt;Bonjour chères et chers membres!&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Notre prochaine AG aura lieu le mercredi 24 Septembre 2025&lt;/strong&gt; à la salle des Cimes au bar &amp;ldquo;Le Phoenix&amp;rdquo; en lieu et place des entraînements, dès 19h.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Actualités on Badminton Club Le Vaud</title>
+		<link>http://localhost:1313/blog/</link>
+		<description>Recent content in Actualités on Badminton Club Le Vaud</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 17 Jun 2025 06:07:08 +0200</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Assemblée générale 2025</title>
+				<link>http://localhost:1313/blog/ag2025/</link>
+				<pubDate>Tue, 17 Jun 2025 06:07:08 +0200</pubDate>
+				<guid>http://localhost:1313/blog/ag2025/</guid>
+				<description>&lt;p&gt;Bonjour chères et chers membres!&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Notre prochaine AG aura lieu le mercredi 24 Septembre 2025&lt;/strong&gt; à la salle des Cimes au bar &amp;ldquo;Le Phoenix&amp;rdquo; en lieu et place des entraînements, dès 19h.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
