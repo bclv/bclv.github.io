@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Badminton Club Le Vaud</title>
-		<link>http://localhost:1313/tags/</link>
+		<link>https://bclv.ch/tags/</link>
 		<description>Recent content in Tags on Badminton Club Le Vaud</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Tue, 17 Jun 2025 06:07:08 +0200</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://bclv.ch/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Ag 2025</title>
-				<link>http://localhost:1313/tags/ag-2025/</link>
+				<link>https://bclv.ch/tags/ag-2025/</link>
 				<pubDate>Tue, 17 Jun 2025 06:07:08 +0200</pubDate>
-				<guid>http://localhost:1313/tags/ag-2025/</guid>
+				<guid>https://bclv.ch/tags/ag-2025/</guid>
 				<description></description>
 			</item>
 	</channel>
